@@ -1,0 +1,28 @@
+                                 precision    recall  f1-score   support
+
+                        allergy       0.90      0.90      0.90        10
+                      arthritis       1.00      1.00      1.00        10
+               bronchial asthma       0.91      1.00      0.95        10
+           cervical spondylosis       1.00      1.00      1.00        10
+                    chicken pox       0.90      0.90      0.90        10
+                    common cold       0.91      1.00      0.95        10
+                         dengue       1.00      0.80      0.89        10
+                       diabetes       1.00      1.00      1.00        10
+                  drug reaction       0.89      1.00      0.94         8
+               fungal infection       1.00      1.00      1.00         9
+gastroesophageal reflux disease       0.90      0.90      0.90        10
+                   hypertension       1.00      1.00      1.00        10
+                       impetigo       1.00      1.00      1.00        10
+                       jaundice       1.00      0.86      0.92         7
+                        malaria       1.00      1.00      1.00        10
+                       migraine       1.00      0.90      0.95        10
+           peptic ulcer disease       1.00      0.90      0.95        10
+                      pneumonia       1.00      0.90      0.95        10
+                      psoriasis       1.00      1.00      1.00        10
+                        typhoid       0.82      1.00      0.90         9
+        urinary tract infection       0.90      1.00      0.95         9
+                 varicose veins       1.00      1.00      1.00        10
+
+                       accuracy                           0.96       212
+                      macro avg       0.96      0.96      0.96       212
+                   weighted avg       0.96      0.96      0.96       212
