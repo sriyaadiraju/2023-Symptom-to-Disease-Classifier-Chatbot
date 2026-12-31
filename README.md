@@ -35,7 +35,7 @@ symptom text -> TF-IDF (word 1-2 grams, stop words removed) -> classifier -> top
 - Shows the top 3 conditions with probabilities
 - Asks for more detail when the top match is under 25%
 - Urgent phrases (chest pain, can't breathe, ...) skip the model and point to emergency care
-- If `REPLICATE_API_TOKEN` is set, Llama 3 8B Instruct on Replicate writes a short friendly reply from the predictions, otherwise a plain reply
+- If `REPLICATE_API_TOKEN` is set, Llama 2 7B Instruct on Replicate writes a short friendly reply from the predictions, otherwise a plain reply
 - Always reminds the user it is not medical advice
 
 ```
