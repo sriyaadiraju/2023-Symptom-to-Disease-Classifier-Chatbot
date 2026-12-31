@@ -5,7 +5,7 @@ import os
 
 import joblib
 
-LLM_MODEL = "meta/meta-llama-3-8b-instruct"
+LLM_MODEL = "meta/meta-llama-2-7b-instruct"
 DISCLAIMER = "This is an ML demo, not medical advice. Please see a doctor."
 
 # don't guess on these, send them to emergency care
